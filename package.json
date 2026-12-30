@@ -1,1 +1,1 @@
-{"name":"mistclone-demo-broken","version":"1.0.0","private":true,"scripts":{"test":"node --test"}}
+{"name":"mistclone-demo-broken","version":"1.0.0","private":true,"scripts":{"test":"node --test","check-setup":"node --check setup.test.js"}}
